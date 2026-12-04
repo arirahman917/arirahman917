@@ -14,20 +14,12 @@
       <stop offset="100%" stop-color="#6D8BFF" stop-opacity="0.06" />
     </linearGradient>
   </defs>
-  <defs>
-    <clipPath id="ribbonClip">
-      <rect x="0" y="0" width="1000" height="24" />
-    </clipPath>
-  </defs>
   <style><![CDATA[
     .sans { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
     @keyframes fGlideA { from { transform: translate3d(0,0,0); } to { transform: translate3d(-1000px,0,0); } }
     @keyframes fGlideB { from { transform: translate3d(-1000px,0,0); } to { transform: translate3d(0,0,0); } }
     .fg-a { animation: fGlideA 14s linear infinite; }
     .fg-b { animation: fGlideB 19s linear infinite; }
-    @media (prefers-reduced-motion: reduce) {
-      .fg-a, .fg-b { animation: none !important; transform: none !important; }
-    }
   ]]></style>
 
   <rect x="0" y="0" width="1000" height="124" rx="14" ry="14" fill="#080B18" />

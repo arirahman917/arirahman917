@@ -62,20 +62,6 @@
       to   { transform: translate3d(-1000px, 0, 0); }
     }
     .b-rib { animation: baseRibbon 15s linear infinite; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .bw-1, .bw-2, .bw-3, .bw-4, .bw-5,
-      .sync-s, .sync-c, .rp-1, .rp-2, .rp-3,
-      .traj, .orb-t, .b-rib {
-        animation: none !important;
-        transform: none !important;
-        opacity: 1 !important;
-      }
-      .rp-1 { r: 26px; opacity: 0.45 !important; }
-      .rp-2 { r: 16px; opacity: 0.70 !important; }
-      .rp-3 { r: 10px; opacity: 0.85 !important; }
-      .orb-t { transform: translate3d(76px, -26px, 0) !important; }
-    }
   ]]></style>
 
   <!-- 4 Borderless Tonal Columns (ZERO strokes/outlines, ZERO icons) -->
