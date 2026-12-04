@@ -41,13 +41,6 @@
 - **First Author**, Jurnal JTIK (SINTA 4) · [Article](https://journal.lembagakita.com/jtik/article/view/5949) · [DOI](https://doi.org/10.35870/jtik.v10i3.5949)
 - **UI/UX Case Study**, Technoday UNS 2025 (`Pelita`) · [Figma](https://www.figma.com/design/KUmMTGtHvbLsSeFWhH65fW/PELITA?node-id=0-1&t=esYIzgAeGuIs8wbt-1)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-divider-dark.svg" />
-    <img src="./assets/wave-divider-light.svg" width="1000" alt="" />
-  </picture>
-</div>
-
 ### GitHub Activity
 
 <div align="center">
