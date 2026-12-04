@@ -27,13 +27,6 @@
 
 ### Selected Work
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-motion-dark.svg" />
-    <img src="./assets/work-motion-light.svg" width="1000" alt="Animated domain visuals for Landeuh Village, Toko All Rahman, RINTIK WebGIS, and LacakHub" />
-  </picture>
-</div>
-
 - **Landeuh Village Riverside**: Booking platform & Midtrans payment (`IDR 12.5M`) · [Live](https://landeuhvillage.com) · [Repo](https://github.com/arirahman917/Project-Landeuh---Sisfor) · [Figma](https://www.figma.com/design/8a0XeFLcU2a9r1fzh7e8Y0/Landeuh?node-id=0-1&t=fAakpxbsHmtpZUCN-1)
 - **Toko All Rahman**: Offline-first Flutter POS (`7 releases`) & React ordering catalog · [Web](https://toko-allrahman.vercel.app) · [Repo](https://github.com/arirahman917/toko-allrahman-app) · [Figma](https://www.figma.com/design/UD1mzcU4TOFQMzJeVYDipb/Aplikasi-Kasir-Al-Rohman?t=4yKjJZaLuj7ZYuWl-1)
 - **Asrama IPB Sukasari**: GSAP branding site & Firestore admissions (`43` applicants) · [Live](https://asramaipbsukasari.com) · [Repo](https://github.com/arirahman917/web_asrama-ipb-sukasari_with-react-vite) · [Figma](https://www.figma.com/design/GQEvGid4hmOxViUjItaO7z/Web-AIS?node-id=0-1&t=BqG9kbzEjqY9eggT-1)
