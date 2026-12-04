@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="Animated domain mechanics for Landeuh Booking, Toko All Rahman POS, RINTIK WebGIS, and LacakHub Microservices">
+  <defs>
+    <clipPath id="ribbonClip">
+      <rect x="0" y="0" width="1000" height="24" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; }
+
+    /* Column 1: Booking Wave Lock */
+    @keyframes barWave {
+      0%, 100% { transform: scaleY(0.42); opacity: 0.45; }
+      45%      { transform: scaleY(1); opacity: 1; }
+    }
+    .bw-1 { transform-box: fill-box; transform-origin: center bottom; animation: barWave 2.8s ease-in-out 0.0s infinite; }
+    .bw-2 { transform-box: fill-box; transform-origin: center bottom; animation: barWave 2.8s ease-in-out 0.3s infinite; }
+    .bw-3 { transform-box: fill-box; transform-origin: center bottom; animation: barWave 2.8s ease-in-out 0.6s infinite; }
+    .bw-4 { transform-box: fill-box; transform-origin: center bottom; animation: barWave 2.8s ease-in-out 0.9s infinite; }
+    .bw-5 { transform-box: fill-box; transform-origin: center bottom; animation: barWave 2.8s ease-in-out 1.2s infinite; }
+
+    /* Column 2: Converging Offline Sync Streams */
+    @keyframes flowDash {
+      from { stroke-dashoffset: 60; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes syncCorePulse {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50%      { transform: scale(1.32); opacity: 1; }
+    }
+    .sync-s { stroke-dasharray: 8 10; animation: flowDash 1.8s linear infinite; }
+    .sync-c { transform-box: fill-box; transform-origin: center center; animation: syncCorePulse 2.4s ease-in-out infinite; }
+
+    /* Column 3: Spatial WebGL Ripples */
+    @keyframes rippleA { 0% { r: 6; opacity: 0.9; } 100% { r: 34; opacity: 0; } }
+    @keyframes rippleB { 0% { r: 6; opacity: 0.75; } 100% { r: 28; opacity: 0; } }
+    @keyframes rippleC { 0% { r: 6; opacity: 0.6; } 100% { r: 22; opacity: 0; } }
+    .rp-1 { animation: rippleA 3.6s ease-out 0.0s infinite; }
+    .rp-2 { animation: rippleB 3.6s ease-out 1.2s infinite; }
+    .rp-3 { animation: rippleC 3.6s ease-out 2.4s infinite; }
+
+    /* Column 4: Parabolic Event Trajectory */
+    @keyframes trajSweep {
+      0%   { stroke-dashoffset: 180; opacity: 0.2; }
+      40%  { opacity: 1; }
+      85%  { stroke-dashoffset: 0; opacity: 0.95; }
+      100% { stroke-dashoffset: -180; opacity: 0.2; }
+    }
+    @keyframes orbTravel {
+      0%   { transform: translate3d(0px, 0px, 0); opacity: 0; }
+      15%  { opacity: 1; }
+      50%  { transform: translate3d(76px, -26px, 0); opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translate3d(152px, 0px, 0); opacity: 0; }
+    }
+    .traj { stroke-dasharray: 48 132; animation: trajSweep 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .orb-t { animation: orbTravel 3.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+
+    /* Shared bottom harmonic wave */
+    @keyframes baseRibbon {
+      from { transform: translate3d(0px, 0, 0); }
+      to   { transform: translate3d(-1000px, 0, 0); }
+    }
+    .b-rib { animation: baseRibbon 15s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bw-1, .bw-2, .bw-3, .bw-4, .bw-5,
+      .sync-s, .sync-c, .rp-1, .rp-2, .rp-3,
+      .traj, .orb-t, .b-rib {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+      .rp-1 { r: 26px; opacity: 0.45 !important; }
+      .rp-2 { r: 16px; opacity: 0.70 !important; }
+      .rp-3 { r: 10px; opacity: 0.85 !important; }
+      .orb-t { transform: translate3d(76px, -26px, 0) !important; }
+    }
+  ]]></style>
+
+  <!-- 4 Borderless Tonal Columns (ZERO strokes/outlines, ZERO icons) -->
+  <!-- Pillar 1: Landeuh -->
+  <g transform="translate(0, 0)" class="sans">
+    <rect x="0" y="0" width="235" height="196" rx="14" fill="#0B1124" />
+    <text x="22" y="34" font-size="15" font-weight="700" fill="#FFFFFF">Landeuh Villa</text>
+    <text x="22" y="53" class="mono" font-size="11" font-weight="600" fill="#A8BCFF">Slot Lock · IDR 12.5M</text>
+
+    <!-- Booking Wave Bars -->
+    <g transform="translate(22, 92)">
+      <rect class="bw-1" x="0" y="0" width="12" height="44" rx="6" fill="#6D8BFF" />
+      <rect class="bw-2" x="24" y="0" width="12" height="44" rx="6" fill="#2855FF" />
+      <rect class="bw-3" x="48" y="0" width="12" height="44" rx="6" fill="#2855FF" />
+      <rect class="bw-4" x="72" y="0" width="12" height="44" rx="6" fill="#6D8BFF" />
+      <rect class="bw-5" x="96" y="0" width="12" height="44" rx="6" fill="#2855FF" />
+      <rect class="bw-2" x="120" y="0" width="12" height="44" rx="6" fill="#6D8BFF" />
+      <rect class="bw-4" x="144" y="0" width="12" height="44" rx="6" fill="#2855FF" />
+      <rect class="bw-1" x="168" y="0" width="12" height="44" rx="6" fill="#334155" />
+    </g>
+    <text x="22" y="172" class="mono" font-size="10.5" fill="#94A3B8">Midtrans · OWASP 0 High</text>
+  </g>
+
+  <!-- Pillar 2: Toko All Rahman -->
+  <g transform="translate(255, 0)" class="sans">
+    <rect x="0" y="0" width="235" height="196" rx="14" fill="#0B1124" />
+    <text x="22" y="34" font-size="15" font-weight="700" fill="#FFFFFF">Toko All Rahman</text>
+    <text x="22" y="53" class="mono" font-size="11" font-weight="600" fill="#A8BCFF">Offline POS · 7 Releases</text>
+
+    <!-- Converging 3-Device Sync Curves -->
+    <g transform="translate(22, 82)" fill="none">
+      <circle cx="8" cy="8" r="4.5" fill="#6D8BFF" />
+      <circle cx="8" cy="30" r="4.5" fill="#2855FF" />
+      <circle cx="8" cy="52" r="4.5" fill="#6D8BFF" />
+
+      <path d="M 14 8 C 68 8, 92 30, 154 30" stroke="#1E293B" stroke-width="2" />
+      <path class="sync-s" d="M 14 8 C 68 8, 92 30, 154 30" stroke="#6D8BFF" stroke-width="2.2" stroke-linecap="round" />
+
+      <path d="M 14 30 L 154 30" stroke="#1E293B" stroke-width="2" />
+      <path class="sync-s" d="M 14 30 L 154 30" stroke="#2855FF" stroke-width="2.4" stroke-linecap="round" />
+
+      <path d="M 14 52 C 68 52, 92 30, 154 30" stroke="#1E293B" stroke-width="2" />
+      <path class="sync-s" d="M 14 52 C 68 52, 92 30, 154 30" stroke="#6D8BFF" stroke-width="2.2" stroke-linecap="round" />
+
+      <circle class="sync-c" cx="164" cy="30" r="9" fill="#2855FF" />
+      <circle cx="164" cy="30" r="3.5" fill="#FFFFFF" />
+    </g>
+    <text x="22" y="172" class="mono" font-size="10.5" fill="#94A3B8">IsarDB UUID -&gt; Supabase</text>
+  </g>
+
+  <!-- Pillar 3: RINTIK WebGIS -->
+  <g transform="translate(510, 0)" class="sans">
+    <rect x="0" y="0" width="235" height="196" rx="14" fill="#0B1124" />
+    <text x="22" y="34" font-size="15" font-weight="700" fill="#FFFFFF">RINTIK WebGIS</text>
+    <text x="22" y="53" class="mono" font-size="11" font-weight="600" fill="#A8BCFF">1,225 SMEs · WebGL</text>
+
+    <!-- Spatial Radar Ripples -->
+    <g transform="translate(117, 114)">
+      <circle cx="-58" cy="-16" r="2.6" fill="#334155" />
+      <circle cx="-42" cy="22" r="2.6" fill="#6D8BFF" />
+      <circle cx="48" cy="-18" r="2.6" fill="#6D8BFF" />
+      <circle cx="62" cy="18" r="2.6" fill="#334155" />
+      <circle cx="-20" cy="-24" r="2.6" fill="#2855FF" />
+      <circle cx="28" cy="24" r="2.6" fill="#2855FF" />
+
+      <circle class="rp-1" cx="0" cy="0" r="6" fill="none" stroke="#2855FF" stroke-width="1.6" />
+      <circle class="rp-2" cx="0" cy="0" r="6" fill="none" stroke="#6D8BFF" stroke-width="1.4" />
+      <circle class="rp-3" cx="0" cy="0" r="6" fill="none" stroke="#2855FF" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="5" fill="#2855FF" />
+    </g>
+    <text x="22" y="172" class="mono" font-size="10.5" fill="#94A3B8">MapLibre · 100 A11y/SEO</text>
+  </g>
+
+  <!-- Pillar 4: LacakHub Microservices -->
+  <g transform="translate(765, 0)" class="sans">
+    <rect x="0" y="0" width="235" height="196" rx="14" fill="#0B1124" />
+    <text x="22" y="34" font-size="15" font-weight="700" fill="#FFFFFF">LacakHub</text>
+    <text x="22" y="53" class="mono" font-size="11" font-weight="600" fill="#A8BCFF">Microservices · 22 Vitest</text>
+
+    <!-- Parabolic Event Trajectory -->
+    <g transform="translate(36, 128)">
+      <path d="M 0 0 Q 76 -52, 152 0" fill="none" stroke="#1E293B" stroke-width="2" />
+      <path class="traj" d="M 0 0 Q 76 -52, 152 0" fill="none" stroke="#6D8BFF" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="152" y2="0" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="3 5" />
+
+      <circle cx="0" cy="0" r="6" fill="#2855FF" />
+      <circle cx="76" cy="0" r="4.5" fill="#6D8BFF" />
+      <circle cx="152" cy="0" r="6" fill="#2855FF" />
+      <circle class="orb-t" cx="0" cy="0" r="4.5" fill="#FFFFFF" />
+    </g>
+    <text x="22" y="172" class="mono" font-size="10.5" fill="#94A3B8">RabbitMQ · Redis · Docker</text>
+  </g>
+
+  <!-- Continuous Kinetic Ribbon Unifying Base -->
+  <g transform="translate(0, 206)" clip-path="url(#ribbonClip)">
+    <path class="b-rib" d="M 0 12 C 166 2, 333 22, 500 12 C 666 2, 833 22, 1000 12 C 1166 2, 1333 22, 1500 12 C 1666 2, 1833 22, 2000 12" fill="none" stroke="#2855FF" stroke-opacity="0.4" stroke-width="1.5" />
+  </g>
+</svg>

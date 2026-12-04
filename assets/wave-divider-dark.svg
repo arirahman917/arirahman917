@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="presentation" aria-hidden="true">
+  <style><![CDATA[
+    @keyframes wdA { from { transform: translate3d(0,0,0); } to { transform: translate3d(-1000px,0,0); } }
+    @keyframes wdB { from { transform: translate3d(-1000px,0,0); } to { transform: translate3d(0,0,0); } }
+    .wda { animation: wdA 12s linear infinite; }
+    .wdb { animation: wdB 17s linear infinite; }
+    .wdc { animation: wdA 22s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .wda, .wdb, .wdc { animation: none !important; transform: none !important; }
+    }
+  ]]></style>
+  <g fill="none" stroke-linecap="round">
+    <path class="wda" d="M 0 28 C 125 10, 375 46, 500 28 C 625 10, 875 46, 1000 28 C 1125 10, 1375 46, 1500 28 C 1625 10, 1875 46, 2000 28" stroke="#2855FF" stroke-opacity="0.55" stroke-width="1.5" />
+    <path class="wdb" d="M 0 28 C 166 44, 333 12, 500 28 C 666 44, 833 12, 1000 28 C 1166 44, 1333 12, 1500 28 C 1666 44, 1833 12, 2000 28" stroke="#6D8BFF" stroke-opacity="0.40" stroke-width="1.2" />
+    <path class="wdc" d="M 0 28 C 200 18, 300 38, 500 28 C 700 18, 800 38, 1000 28 C 1200 18, 1300 38, 1500 28 C 1700 18, 1800 38, 2000 28" stroke="#1235D8" stroke-opacity="0.30" stroke-width="1" />
+  </g>
+</svg>
