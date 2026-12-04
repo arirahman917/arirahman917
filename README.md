@@ -59,21 +59,23 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arirahman917&amp;theme=nord_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arirahman917&amp;theme=default" alt="Ari Rahman GitHub profile details and annual contribution chart" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/profile-details-nord_dark.svg" />
+    <img src="./assets/stats/profile-details-default.svg" alt="Ari Rahman GitHub profile details and annual contribution chart" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arirahman917&amp;theme=nord_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arirahman917&amp;theme=default" alt="Ari Rahman repositories per programming language" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/repos-per-language-nord_dark.svg" />
+    <img src="./assets/stats/repos-per-language-default.svg" alt="Ari Rahman repositories per programming language" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arirahman917&amp;theme=nord_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arirahman917&amp;theme=default" alt="Ari Rahman GitHub repository and commit stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/stats-nord_dark.svg" />
+    <img src="./assets/stats/stats-default.svg" alt="Ari Rahman GitHub repository and commit stats" />
   </picture>
 </div>
+
+<br />
 
 <div align="center">
   <img src="./assets/footer-wave.svg" width="1000" alt="Ari Rahman - Bogor, Indonesia" />
